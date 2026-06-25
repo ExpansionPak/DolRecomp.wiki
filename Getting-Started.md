@@ -26,3 +26,18 @@ There are two ways to do this.
 1. Open the project folder in VSCode.
 2. Ensure you have the **CMake Tools** extension installed.
 3. Build the project by pressing `Ctrl + Shift + P`, and select `CMake: Build`. Select a build kit if prompted to.
+
+## Method 2. Using the command line
+If you prefer the command line or you're on a Unix platform you can build the project using CMake with the following commands in this specific order
+
+From the repo root:
+
+```
+cmake -S . -B build
+cmake --build build --config Release -j 14
+ctest --test-dir build -C Release --output-on-failure
+```
+
+On Windows, Clang, GCC/MinGW, and MSVC-style generators should all work. If [**devkitPro**](https://github.com/devkitPro/installer/releases) is installed, **CMake** also checks its MSYS2 zlib location.
+
+**devkitPro** is highly recommended for Wii U recomps.
