@@ -18,7 +18,7 @@ git clone https://github.com/ExpansionPak/DolRecomp.git
 cd DolRecomp
 ```
 
-## 2. Building
+## 2. Building:
 
 There are two ways to do this.
 
@@ -41,3 +41,20 @@ ctest --test-dir build -C Release --output-on-failure
 On Windows, Clang, GCC/MinGW, and MSVC-style generators should all work. If [**devkitPro**](https://github.com/devkitPro/installer/releases) is installed, **CMake** also checks its MSYS2 zlib location.
 
 **devkitPro** is highly recommended for Wii U recomps.
+
+3. Success! Running the output:
+After the build completes, the executable will be located in the `build` directory. You can run it directly from your terminal:
+
+For **Unix** platforms:
+```
+./DolRecomp
+```
+
+On **cmd**:
+```
+DolRecomp.exe
+```
+Or
+```
+DolRecomp
+```
