@@ -42,7 +42,7 @@ On Windows, Clang, GCC/MinGW, and MSVC-style generators should all work. If [**d
 
 **devkitPro** is highly recommended for Wii U recomps.
 
-3. Success! Running the output:
+## 3. Success! Running the output:
 After the build completes, the executable will be located in the `build` directory. You can run it directly from your terminal:
 
 For **Unix** platforms:
