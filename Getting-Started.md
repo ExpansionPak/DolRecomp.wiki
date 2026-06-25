@@ -9,3 +9,20 @@ The latest downloads for **CMake** are available [here](https://cmake.org/downlo
 > [!WARNING]
 > Versions of CMake that are below 3.16 will **not** work with this project.
 
+Now that you have **CMake** installed, let's go right into the steps for building this project!
+
+## 1. Clone the repository:
+
+```
+git clone https://github.com/ExpansionPak/DolRecomp.git
+cd DolRecomp
+```
+
+## 2. Building
+
+There are two ways to do this.
+
+### Method 1. Using VSCode
+1. Open the project folder in VSCode.
+2. Ensure you have the **CMake Tools** extension installed.
+3. Build the project by pressing `Ctrl + Shift + P`, and select `CMake: Build`. Select a build kit if prompted to.
