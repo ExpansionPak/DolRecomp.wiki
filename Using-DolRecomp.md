@@ -7,7 +7,7 @@ You will first need to extract the `.dol` file from your GameCube ISO rom. This 
 
 ```bash
 dolrecomp.exe extract path\to\iso extracted
-dolrecomp.exe extract path\to\iso extracted
+dolrecomp.exe extract path\to\wbfs extracted
 ```
 
 > Note: Currently. The Disk extractor only accepts `.iso and .wbfs`. Support for `.gcm` and `rvz` **may** arrive in future updates.
