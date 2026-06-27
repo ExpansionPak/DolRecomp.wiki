@@ -1,7 +1,7 @@
 Hey there! This is a tutorial on how to build DolRecomp. Since this is a pure C project using CMake, the build process is pretty straightforward.
 
 You will need:
-1. **A C11 Compiler**: (e.g., GCC, Clang, or MSVC)
+1. **A C Compiler**: (e.g., GCC, Clang, or MSVC)
 2. **CMake**: (Version 3.16 or higher)
 
 The latest downloads for **CMake** are available [here](https://cmake.org/download/). For legacy versions, [here](https://cmake.org/files/).
