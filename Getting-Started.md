@@ -43,18 +43,4 @@ On Windows, Clang, GCC/MinGW, and MSVC-style generators should all work. If [**d
 **devkitPro** is highly recommended for Wii U recomps.
 
 ## 3. Success! Running the output:
-After the build completes, the executable will be located in the `build` directory. You can run it directly from your terminal:
-
-For **Unix** platforms:
-```
-./DolRecomp
-```
-
-On **cmd**:
-```
-DolRecomp.exe
-```
-Or
-```
-DolRecomp
-```
+After the build completes, the executable will be located in the `build` directory. You can now proceed to the next page of this wiki. Click [here](https://github.com/ExpansionPak/DolRecomp/wiki/Using-DolRecomp) to continue.
