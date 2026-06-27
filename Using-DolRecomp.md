@@ -10,7 +10,7 @@ dolrecomp.exe extract path\to\iso extracted
 dolrecomp.exe extract path\to\iso extracted
 ```
 
-> Note: Currently. The Disk extractor only accepts `.iso and .wbfs`
+> Note: Currently. The Disk extractor only accepts `.iso and .wbfs`. Support for `.gcm` and `rvz` **may** arrive in future updates.
 
 Once you have that extracted. You can now run DolRecomp with it!
 
