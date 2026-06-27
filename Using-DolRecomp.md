@@ -5,12 +5,24 @@ Now that you have successfully built DolRecomp on your PC. Here's a guide on how
 ### 1. GameCube:
 You will first need to extract the `.dol` file from your GameCube ISO rom. This can be done using Dolphin Emulator, or, you can use DolRecomp's built-in disc extractor.
 
+#### DolRecomp Built-in disc extractor
+
 ```bash
 dolrecomp.exe extract path\to\iso extracted
 dolrecomp.exe extract path\to\wbfs extracted
 ```
 
 > Note: Currently. The Disk extractor only accepts `.iso and .wbfs`. Support for `.gcm` and `rvz` **may** arrive in future updates.
+
+#### Dolphin DOL extraction
+
+1. Ensure GameCube ISO is on path
+2. Right click on game and select properties
+3. Select the filesystems tab
+4. Right click the disc at the top and select Extract Entire Disc then choose the folder
+5. In the extracted folder it will be in DATA/sys/main.dol
+
+#### Generating code
 
 Once you have that extracted. You can now run DolRecomp with it!
 
