@@ -28,7 +28,7 @@ dolrecomp.exe --gamecube path\to\main.dol build
 
 Which will only generate the recompiled output folder in the directory where you are running `dolrecomp.exe`.
 
-Here is what DolRecomp should output when recompiling a main.dol file.
+Here i've used DolRecomp to recompile the extracted `main.dol` file from the Luigi's Mansion USA (GLME01) ROM `.iso`. The output printed out is:
 
 ```bash
 === DOL Info ===
