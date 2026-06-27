@@ -1,3 +1,1 @@
-Welcome to the DolRecomp wiki!
-
-TBA
+Welcome to the DolRecomp wiki! DolRecomp is a tool used to statically recompile GameCube / Wii DOLs, and even Wii U RPXs.
