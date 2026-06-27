@@ -11,3 +11,11 @@ dolrecomp.exe extract path\to\iso extracted
 ```
 
 > Note: Currently. The Disk extractor only accepts `.iso and .wbfs`
+
+Once you have that extracted. You can now run DolRecomp with it!
+
+You can simply do so by using this command
+
+```
+dolrecomp.exe --gamecube path\to\main.dol build
+```
