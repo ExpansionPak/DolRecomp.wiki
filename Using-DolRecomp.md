@@ -23,7 +23,7 @@ dolrecomp.exe --gamecube path\to\main.dol build
 > The "build" argument is where the recompiled output folder is stored. If you do not wish to store it this way, you can simply run:
 
 ```bash
-dolrecomp.exe --gamecube path\to\main.dol build
+dolrecomp.exe --gamecube path\to\main.dol
 ```
 
 Which will only generate the recompiled output folder in the directory where you are running `dolrecomp.exe`.
