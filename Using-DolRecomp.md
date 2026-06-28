@@ -124,23 +124,23 @@ Once this is complete, you will have a new folder called `database` containing t
 
 ```bash
 # Windows
-dolrecomp.exe -j14 path\to\main.dol <6 character ID> build_output
+dolrecomp.exe path\to\main.dol <title-ID> build_output
 
 # MacOS/Linux
-./dolrecomp -j$(sysctl -n hw.logicalcpu) path/to/main.dol <6 character ID> build_output
+./dolrecomp path/to/main.dol <title-ID> build_output
 ```
 
 > The "build_output" argument is where the recompiled output folder is stored. If you do not wish to store it this way, you can run it like this:
 
 ```bash
 # Windows
-dolrecomp.exe -j14 path\to\main.dol <6 character ID>
+dolrecomp.exe path\to\main.dol <title-ID>
 
 # MacOS/Linux
-./dolrecomp -j$(sysctl -n hw.logicalcpu) path/to/main.dol <6 character ID>
+./dolrecomp path/to/main.dol <title-ID>
 ```
 
-This will only generate the recompiled output folder in the directory where you are running `dolrecomp.exe` in a folder called <6 character ID>_generated.
+This will only generate the recompiled output folder in the directory where you are running `dolrecomp.exe` in a folder called <title-ID>_generated.
 
 Here I've used DolRecomp to recompile the extracted `main.dol` file from the New Super Mario Bros. Wii USA (SMNE01) ROM `.iso`:
 
