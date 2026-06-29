@@ -18,7 +18,7 @@ dolrecomp.exe extract path\to\wbfs extracted
 ./dolrecomp extract path/to/wbfs extracted
 ```
 
-> Note: Currently. The Disk extractor only accepts `.iso and .wbfs`. Support for `.gcm` and `.rvz` **may** arrive in future updates.
+> Note: Currently. The Disk extractor only accepts `.iso` and `.wbfs`. Support for `.gcm` and `.rvz` **may** arrive in future updates.
 
 #### Dolphin DOL extraction
 
