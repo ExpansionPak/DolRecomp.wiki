@@ -27,7 +27,7 @@ There are two ways to do this.
 2. Ensure you have the **CMake Tools** extension installed.
 3. Build the project by pressing `Ctrl + Shift + P`, and select `CMake: Build`. Select a build kit if prompted to.
 
-## Method 2. Using the command line
+### Method 2. Using the command line
 If you prefer the command line or you're on a Unix platform you can build the project using CMake with the following commands in this specific order
 
 From the repo root:
