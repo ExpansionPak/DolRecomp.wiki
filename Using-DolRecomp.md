@@ -1,10 +1,10 @@
 Now that you have successfully built DolRecomp on your PC. Here's a guide on how to recompile GameCube DOLs, Wii DOLs, and even Wii U RPXs!
 
-You will first need to extract the `.dol` file from your ISO ROM. This can be done using Dolphin Emulator, or, you can use DolRecomp's built-in disc extractor.
+You will first need to extract the `.dol` file from your ISO ROM. This can be done using Dolphin Emulator, or you can use DolRecomp's built-in disc extractor.
 
 ## DOL Extraction
 
-### Gamecube and Wii
+### GameCube and Wii
 
 #### DolRecomp Built-in disc extractor
 
@@ -22,9 +22,9 @@ dolrecomp.exe extract path\to\wbfs extracted
 
 #### Dolphin DOL extraction
 
-1. Ensure GameCube ISO is on the path
-2. Right-click on the game and select properties
-3. Select the filesystems tab
+1. Ensure the GameCube ISO is on the path
+2. Right-click on the game and select Properties
+3. Select the Filesystems tab
 4. Right-click the disc at the top and select Extract Entire Disc, then choose the folder
 5. In the extracted folder, it will be in DATA/sys/main.dol
 
@@ -34,9 +34,9 @@ INCOMPLETE
 
 ## Generating code
 
-### 1. GameCube:
+### GameCube:
 
-With the extracted main.dol file you can use it, it will be located in the sys folder.
+With the extracted main.dol file, you can use it; it will be located in the sys folder.
 
 ```bash
 # Windows
@@ -106,7 +106,7 @@ done!
   chunks: .\generated\chunks (131 files)
 ```
 
-### 2. Wii
+### Wii
 
 With the extracted main.dol file you can use it, it will be located in the sys folder.
 
@@ -175,7 +175,7 @@ decoding text[0]: 2480 instructions at 0x80004000
 decoding text[1]: 760984 instructions at 0x80006780
   760984 decoded, 737431 known, 23553 embedded data, 0 unknown
   writing 186 chunks with 8 jobs
-warning: this DOL may patch executable memory at runtime. generated code many need additional patches
+warning: this DOL may patch executable memory at runtime. generated code may need additional patches
   possible patching instructions:
     0x8000434C-0x8000434C
     0x800048EC-0x800048EC
@@ -192,6 +192,6 @@ done!
   chunks: ./SMNE01_generated/chunks (187 files)
 ```
 
-### 3. Wii U (Experimental)
+### Wii U (Experimental)
 
 INCOMPLETE
