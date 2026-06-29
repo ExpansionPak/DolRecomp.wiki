@@ -28,7 +28,7 @@ dolrecomp.exe extract path\to\wbfs extracted
 4. Right-click the disc at the top and select Extract Entire Disc, then choose the folder
 5. In the extracted folder, it will be in DATA/sys/main.dol
 
-### Wii U
+### Wii U (Experimental)
 
 INCOMPLETE
 
