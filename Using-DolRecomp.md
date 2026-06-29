@@ -34,7 +34,7 @@ INCOMPLETE
 
 ## Generating code
 
-### GameCube:
+### GameCube
 
 With the extracted main.dol file, you can use it; it will be located in the sys folder.
 
